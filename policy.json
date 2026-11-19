@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-08",
-  "updated": "08/11/2026",
-  "source": "Tự tổng hợp: NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% đến 31/12/2026); Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP ngày 29/10/2026 về giảm 30% thuế TNDN/TNCN kỳ 2026-2027 (Thời báo Tài chính, Báo Văn hóa); thông báo phí giao dịch 6% của Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí vận hành logistics TikTok Shop cho kiện trên 10 kg từ 12/10/2026 (Người Quan Sát, CafeF)",
+  "version": "2026-11-19",
+  "updated": "19/11/2026",
+  "source": "Tự tổng hợp: NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% đến 31/12/2026); Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP ngày 29/10/2026 về giảm 30% thuế TNDN/TNCN kỳ 2026-2027 (Thời báo Tài chính, Báo Văn hóa); thông báo phí giao dịch 6% của Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí vận hành logistics TikTok Shop cho kiện trên 10 kg từ 12/10/2026 (Người Quan Sát, CafeF); chính sách phí vận chuyển trả hàng TikTok Shop từ 07/12/2026 (CafeBiz 18/11/2026, chưa có thông báo chính thức kèm số hiệu)",
   "_ghi_chu": "Chỉ các ô có trong mục values mới bị thay đổi. Xóa dòng nào bạn muốn tự nhập. Xem bảng tên ô trong HUONG_DAN_XCODE.md.",
   "values": {
     "vat": 8,
@@ -11,14 +11,19 @@
     "t_fix": 3000
   },
   "notes": [
-    "VAT 8% áp dụng đến hết 31/12/2026; đến 08/11/2026 chưa có văn bản gia hạn, từ 01/01/2027 sẽ về 10% nếu không gia hạn.",
+    "VAT 8% áp dụng đến hết 31/12/2026; đến 19/11/2026 chưa có văn bản gia hạn, từ 01/01/2027 sẽ về 10% nếu không gia hạn.",
     "Shopee: phí giao dịch 6% từ 01/05/2026; phí cố định theo ngành, đã gồm VAT; phí hạ tầng 3.000 đ/đơn.",
-    "TikTok Shop: phí giao dịch 6% từ 09/05/2026; hoa hồng theo ngành; phí xử lý đơn 3.000 đ/đơn; từ 12/10/2026 thêm phí logistics 3.000–65.000 đ/kiện cho kiện trên 10 kg (chưa có trong ô t_fix).",
+    "TikTok Shop: phí giao dịch 6% từ 09/05/2026; hoa hồng theo ngành; phí xử lý đơn 3.000 đ/đơn; thêm phí logistics kiện trên 10 kg (từ 12/10/2026) và phí vận chuyển đơn trả hàng do người bán chịu (từ 07/12/2026), đều chưa có trong ô t_fix.",
     "Thuế TNDN: 15% / 17% / 20% theo doanh thu năm trước liền kề. Hỏi kế toán về trường hợp riêng.",
     "Doanh nghiệp doanh thu năm không quá 10 tỷ đồng được giảm 30% số thuế TNDN phải nộp kỳ 2026 và 2027 (NQ 43/2026/QH16; hướng dẫn tại NĐ 398/2026/NĐ-CP ngày 29/10/2026). Ô cit không tự đổi, tự tính nếu đủ điều kiện.",
     "Thuế nhập khẩu theo mã HS; phí đại lý và cước lấy theo báo giá thực tế."
   ],
   "news": [
+    {
+      "when": "TikTok Shop · từ 07/12/2026",
+      "title": "Người bán chịu phí vận chuyển đơn trả hàng (cần kiểm tra)",
+      "text": "Theo CafeBiz (18/11/2026), từ 7/12/2026 với đơn trả hàng do người mua đổi ý hoặc chọn nhầm cỡ, shop thường phải chịu toàn bộ phí vận chuyển trả hàng, shop Mall chịu 50%; người mua được trả miễn phí tối đa 5 lần/tháng. Bài chưa dẫn thông báo chính thức nên app chưa đổi số; Minh nên đối chiếu trong Seller Center và cân nhắc chương trình Hoàn phí vận chuyển (SFR, ví dụ 1.620 đ/đơn). Nguồn: CafeBiz (https://cafebiz.vn/tiktok-shop-sap-thu-phi-tra-hang-shop-thuong-co-500-don-hoan-moi-thang-co-the-mat-them-125-trieu-dong-176261118111133037.chn)."
+    },
     {
       "when": "TikTok Shop · từ 12/10/2026",
       "title": "Phí vận hành logistics cho kiện hàng trên 10 kg",
@@ -32,7 +37,7 @@
     {
       "when": "Thuế · hết hạn 31/12/2026",
       "title": "VAT 8% chưa có tin gia hạn sang 2027",
-      "text": "Mức giảm VAT còn 8% theo Nghị quyết 204/2025/QH15 kết thúc ngày 31/12/2026. Đến 08/11/2026 vẫn chưa có văn bản gia hạn; Báo Văn hóa (8/11/2026) cho biết nếu không có chính sách thay thế thì từ 01/01/2027 thuế suất về 10%. Nguồn: Báo Văn hóa (https://baovanhoa.vn/nhung-chinh-sach-uu-dai-thue-nao-co-the-thay-doi-tu-1-1-2027.html), Báo Chính phủ (https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-204-2025-qh15-ve-giam-thue-gia-tri-gia-tang-119250628082120511.htm)."
+      "text": "Mức giảm VAT còn 8% theo Nghị quyết 204/2025/QH15 kết thúc ngày 31/12/2026. Đến 19/11/2026 vẫn chưa có văn bản gia hạn (Công ty Luật ACC cập nhật 18/11/2026 cũng xác nhận); Báo Văn hóa (8/11/2026) cho biết nếu không có chính sách thay thế thì từ 01/01/2027 thuế suất về 10%. Nguồn: Báo Văn hóa (https://baovanhoa.vn/nhung-chinh-sach-uu-dai-thue-nao-co-the-thay-doi-tu-1-1-2027.html), Báo Chính phủ (https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-204-2025-qh15-ve-giam-thue-gia-tri-gia-tang-119250628082120511.htm)."
     },
     {
       "when": "TikTok Shop · từ 09/05/2026",
