@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-03",
-  "updated": "03/12/2026",
-  "source": "Tự tổng hợp: NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% đến 31/12/2026); tổng kết Kỳ họp thứ Hai QH khóa XVI (NQ 64/2026/QH16, Thị trường Tài chính Tiền tệ 02/12/2026); Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP ngày 29/10/2026 về giảm 30% thuế TNDN/TNCN kỳ 2026-2027 (Thời báo Tài chính, Báo Văn hóa); thông báo phí giao dịch 6% của Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí vận hành logistics TikTok Shop cho kiện trên 10 kg từ 12/10/2026 (Người Quan Sát, CafeF); chính sách phí vận chuyển trả hàng TikTok Shop từ 07/12/2026 (CafeBiz 18/11/2026, chưa có thông báo chính thức kèm số hiệu)",
+  "version": "2026-12-24",
+  "updated": "24/12/2026",
+  "source": "Tự tổng hợp: NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% đến 31/12/2026); tổng kết Kỳ họp thứ Hai QH khóa XVI (NQ 64/2026/QH16, Thị trường Tài chính Tiền tệ 02/12/2026); Thư Viện Pháp Luật (22/12/2026) và VOV (19/12/2026) xác nhận chưa có văn bản gia hạn VAT 8% sang 2027; bảng phí Shopee gồm VAT 10% từ 01/01/2027 (TukiGroup 23/12/2026, chưa thấy thông báo gốc của Shopee); Nghị quyết 43/2026/QH16 và Nghị định 398/2026/NĐ-CP ngày 29/10/2026 về giảm 30% thuế TNDN/TNCN kỳ 2026-2027 (Thời báo Tài chính, Báo Văn hóa); thông báo phí giao dịch 6% của Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí vận hành logistics TikTok Shop cho kiện trên 10 kg từ 12/10/2026 (Người Quan Sát, CafeF); chính sách phí vận chuyển trả hàng TikTok Shop từ 07/12/2026 (CafeBiz 18/11/2026, chưa có thông báo chính thức kèm số hiệu)",
   "_ghi_chu": "Chỉ các ô có trong mục values mới bị thay đổi. Xóa dòng nào bạn muốn tự nhập. Xem bảng tên ô trong HUONG_DAN_XCODE.md.",
   "values": {
     "vat": 8,
@@ -11,8 +11,8 @@
     "t_fix": 3000
   },
   "notes": [
-    "VAT 8% áp dụng đến hết 31/12/2026; Kỳ họp thứ Hai Quốc hội khóa XVI đã bế mạc mà chưa thấy văn bản gia hạn (đến 03/12/2026), nên chuẩn bị tính 10% từ 01/01/2027.",
-    "Shopee: phí giao dịch 6% từ 01/05/2026; phí cố định theo ngành, đã gồm VAT; phí hạ tầng 3.000 đ/đơn.",
+    "VAT 8% áp dụng đến hết 31/12/2026; đến 24/12/2026 chưa có văn bản gia hạn (Thư Viện Pháp Luật, VOV), nên chuẩn bị tính 10% từ 01/01/2027. App sẽ đổi ô vat sang 10% khi vào khung 7 ngày trước hiệu lực nếu vẫn không có gia hạn.",
+    "Shopee: phí giao dịch 6% từ 01/05/2026; phí cố định theo ngành; phí hạ tầng 3.000 đ/đơn (các mức này đã gồm VAT 8%; nếu VAT về 10% thì dự kiến thành 6,11% và 3.056 đ từ 01/01/2027, chờ xác nhận).",
     "TikTok Shop: phí giao dịch 6% từ 09/05/2026; hoa hồng theo ngành; phí xử lý đơn 3.000 đ/đơn; thêm phí logistics kiện trên 10 kg (từ 12/10/2026) và phí vận chuyển đơn trả hàng do người bán chịu (từ 07/12/2026), đều chưa có trong ô t_fix.",
     "Thuế TNDN: 15% / 17% / 20% theo doanh thu năm trước liền kề. Hỏi kế toán về trường hợp riêng.",
     "Doanh nghiệp doanh thu năm không quá 10 tỷ đồng được giảm 30% số thuế TNDN phải nộp kỳ 2026 và 2027 (NQ 43/2026/QH16; hướng dẫn tại NĐ 398/2026/NĐ-CP ngày 29/10/2026). Ô cit không tự đổi, tự tính nếu đủ điều kiện.",
@@ -21,8 +21,13 @@
   "news": [
     {
       "when": "Thuế · hết hạn 31/12/2026",
-      "title": "VAT 8% sắp hết hạn, Quốc hội bế mạc kỳ họp chưa gia hạn",
-      "text": "Mức VAT 8% theo Nghị quyết 204/2025/QH15 kết thúc ngày 31/12/2026. Bài tổng kết Kỳ họp thứ Hai Quốc hội khóa XVI (Nghị quyết 64/2026/QH16, đăng 02/12/2026) không nhắc việc gia hạn giảm VAT sang 2027, và Công ty Luật ACC (cập nhật 18/11/2026) cũng cho biết thuế suất sẽ về 10% từ 01/01/2027 nếu không có chính sách mới. App sẽ chỉ đổi ô vat sang 10% khi gần đến ngày hiệu lực; Minh nên chuẩn bị bảng giá theo VAT 10%. Nguồn: Thị trường Tài chính Tiền tệ (https://thitruongtaichinhtiente.vn/quoc-hoi-ban-hanh-nghi-quyet-ky-hop-thu-hai-tap-trung-thao-go-diem-nghen-khoi-thong-nguon-luc-87452.html), Công ty Luật ACC (https://congtyluatacc.vn/thue-vat-nam-2027-la-8-hay-10/)."
+      "title": "Còn một tuần, VAT 8% vẫn chưa được gia hạn sang 2027",
+      "text": "Thư Viện Pháp Luật (cập nhật 22/12/2026) và VOV (19/12/2026) đều cho biết Nghị quyết 204/2025/QH15 chỉ giảm VAT đến hết 31/12/2026 và hiện chưa có văn bản mới gia hạn; nếu không có gì thay đổi, hàng đang chịu 8% sẽ về 10% từ 01/01/2027. Minh nên chuẩn bị bảng giá và hóa đơn theo VAT 10%. Nguồn: Thư Viện Pháp Luật (https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/thue-vat-2027-la-bao-nhieu-tong-hop-muc-thue-vat-2027-51513.html), VOV (https://vov.vn/kinh-te/chinh-sach-giam-2-thue-gia-tri-gia-tang-sap-het-han-post1359820.vov)."
+    },
+    {
+      "when": "Shopee · dự kiến từ 01/01/2027",
+      "title": "Phí Shopee gồm VAT có thể nhích lên khi VAT về 10% (cần kiểm tra)",
+      "text": "Theo TukiGroup (23/12/2026), mức phí trước thuế của Shopee giữ nguyên nhưng giá đã gồm VAT sẽ tăng khi VAT về 10%: phí xử lý giao dịch 6% thành khoảng 6,11%, Voucher Xtra 5,5% thành 5,6%, phí hạ tầng 3.000 đ thành 3.056 đ/đơn. Bài không dẫn thông báo chính thức của Shopee nên app chưa đổi số; Minh nên đối chiếu thông báo phí trong Shopee Seller Center. Nguồn: TukiGroup (https://tukigroup.vn/muc-thue-suat-thue-gtgt-ap-dung-tren-cac-loai-phi-cua-shopee-tu-ngay-01-01-2027/)."
     },
     {
       "when": "TikTok Shop · từ 07/12/2026",
