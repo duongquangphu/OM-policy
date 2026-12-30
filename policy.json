@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-27",
-  "updated": "27/12/2026",
-  "source": "NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% chỉ đến 31/12/2026); Bộ Tài chính trả lời EuroCham (CafeF, Dân trí 25/12/2026): không gia hạn, VAT về 10% từ 01/01/2027; NQ 43/2026/QH16 và NĐ 398/2026/NĐ-CP (giảm 30% thuế TNDN 2026-2027); bảng phí Shopee gồm VAT 10% từ 01/01/2027 (TukiGroup 23/12/2026, chưa có thông báo gốc của Shopee); thông báo phí giao dịch 6% Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí logistics kiện trên 10 kg TikTok Shop từ 12/10/2026; phí vận chuyển trả hàng TikTok Shop từ 07/12/2026 (CafeBiz, TopData)",
+  "version": "2026-12-31",
+  "updated": "31/12/2026",
+  "source": "NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP (VAT 8% chỉ đến 31/12/2026); Bộ Tài chính trả lời EuroCham (CafeF, Dân trí 25/12/2026): không gia hạn, VAT về 10% từ 01/01/2027; NQ 43/2026/QH16 và NĐ 398/2026/NĐ-CP (giảm 30% thuế TNDN 2026-2027); bảng phí Shopee gồm VAT 10% từ 01/01/2027 (TukiGroup 23/12/2026, Sổ Bán Hàng 29/12/2026; chưa có thông báo gốc của Shopee); thông báo phí giao dịch 6% Shopee (01/05/2026) và TikTok Shop (09/05/2026); phí logistics kiện trên 10 kg TikTok Shop từ 12/10/2026; phí vận chuyển trả hàng TikTok Shop từ 07/12/2026 (CafeBiz, TopData); NĐ 417/2026/NĐ-CP về hải quan hàng TMĐT xuyên biên giới, hiệu lực 01/03/2027 (Báo Đại biểu Nhân dân 02/12/2026)",
   "_ghi_chu": "Chỉ các ô có trong mục values mới bị thay đổi. Xóa dòng nào bạn muốn tự nhập. Xem bảng tên ô trong HUONG_DAN_XCODE.md.",
   "values": {
     "vat": 10,
@@ -25,9 +25,14 @@
       "text": "Trả lời kiến nghị của EuroCham ngày 25/12/2026, Bộ Tài chính cho biết mức giảm 2% theo Nghị quyết 204/2025/QH15 chỉ áp dụng đến hết 31/12/2026; từ 01/01/2027 hàng hóa, dịch vụ đang hưởng 8% trở lại mức 10% theo Luật Thuế GTGT 48/2024/QH15. Hóa đơn lập trong năm 2026 vẫn ghi 8%. Nguồn: CafeF (https://cafef.vn/thue-vat-tu-ngay-1-1-2027-thong-tin-moi-nhat-tu-bo-tai-chinh-188261225100655547.chn), Dân trí (https://dantri.com.vn/kinh-doanh/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-nam-2027-20261225111101774.htm)."
     },
     {
+      "when": "Hải quan · từ 01/03/2027",
+      "title": "Cơ chế hải quan mới cho hàng TMĐT xuyên biên giới (NĐ 417/2026)",
+      "text": "Theo Báo Đại biểu Nhân dân (02/12/2026), Nghị định 417/2026/NĐ-CP có hiệu lực từ 01/03/2027: mỗi đơn nhập qua sàn TMĐT có trị giá hải quan đến 1 triệu đồng được miễn thuế nhập khẩu (tối đa 48 triệu đồng/người mua/năm) nhưng vẫn chịu VAT; sàn và đơn vị vận chuyển phải gửi thông tin đơn hàng cho hải quan trước khi hàng về. Bài báo không nói rõ hàng công ty nhập theo lô rồi bán lại có thuộc diện này không; nên nhờ đại lý hải quan xác nhận. Nguồn: Báo Đại biểu Nhân dân (https://daibieunhandan.vn/tu-1-3-2027-ap-dung-co-che-hai-quan-moi-voi-hang-hoa-thuong-mai-dien-tu-xuyen-bien-gioi-10445855.html)."
+    },
+    {
       "when": "Shopee · dự kiến từ 01/01/2027",
       "title": "Phí Shopee gồm VAT có thể nhích lên khi VAT về 10% (cần kiểm tra)",
-      "text": "Theo TukiGroup (23/12/2026), mức phí trước thuế của Shopee giữ nguyên nhưng giá đã gồm VAT sẽ tăng khi VAT về 10%: phí xử lý giao dịch 6% thành khoảng 6,11%, Voucher Xtra 5,5% thành 5,6%, phí hạ tầng 3.000 đ thành 3.056 đ/đơn. Bài không dẫn thông báo chính thức của Shopee nên app chưa đổi số; Minh nên đối chiếu thông báo phí trong Shopee Seller Center. Nguồn: TukiGroup (https://tukigroup.vn/muc-thue-suat-thue-gtgt-ap-dung-tren-cac-loai-phi-cua-shopee-tu-ngay-01-01-2027/)."
+      "text": "Theo TukiGroup (23/12/2026) và Sổ Bán Hàng (29/12/2026), phí trước thuế của Shopee không đổi nhưng giá đã gồm VAT tăng khi VAT về 10% từ 0h ngày 01/01/2027: phí xử lý giao dịch 6% thành khoảng 6,11%, phí hạ tầng 3.000 đ thành 3.056 đ/đơn, phí cố định theo ngành nhích theo tỉ lệ (ví dụ 1,50% thành 1,53%). Cả hai bài đều không dẫn thông báo gốc của Shopee nên app chưa đổi s_trans, s_fix; Minh nên xem thông báo phí trong Kênh Người Bán. Nguồn: TukiGroup (https://tukigroup.vn/muc-thue-suat-thue-gtgt-ap-dung-tren-cac-loai-phi-cua-shopee-tu-ngay-01-01-2027/), Sổ Bán Hàng (https://sobanhang.com/phi-san-shopee-tang-tu-01-01-2027-cach-giu-loi-nhuan/)."
     },
     {
       "when": "TikTok Shop · từ 07/12/2026",
